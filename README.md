@@ -12,9 +12,6 @@ Designed a reusable template for data preprocessing, exploratory data analysis, 
 <ol>
   <li>
     <a href="#-summary">Summary</a>
-    <ul>
-      <li><a href="#️-built-with">Built With</a></li>
-    </ul>
   </li>
   <li>
     <a href="#-data-preprocessing">Data Preprocessing</a>
@@ -59,13 +56,13 @@ This repository provides a comprehensive **machine learning template** in a Jupy
 
 This template provides a flexible, customizable foundation for various datasets and use cases, making it an ideal starting point for efficient and reproducible machine learning projects. It is specifically tailored to structured tabular data (e.g., .csv, .xls, or SQL tables) using Pandas and Scikit-learn. It is not optimized for text, image, or time series data, which require specialized preprocessing, models, and tools (e.g., TensorFlow, PyTorch).
 
-### 🛠️ Built With
-- [![Python][Python-badge]][Python-url]
-- [![Pandas][Pandas-badge]][Pandas-url]
-- [![Matplotlib][Matplotlib-badge]][Matplotlib-url] 
-- [![Seaborn][Seaborn-badge]][Seaborn-url]
-- [![scikit-learn][scikit-learn-badge]][scikit-learn-url]
-- [![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
+🛠️ **Built With**  
+[![Python][Python-badge]][Python-url]
+[![Pandas][Pandas-badge]][Pandas-url]
+[![Matplotlib][Matplotlib-badge]][Matplotlib-url]
+[![Seaborn][Seaborn-badge]][Seaborn-url]
+[![scikit-learn][scikit-learn-badge]][scikit-learn-url]
+[![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
