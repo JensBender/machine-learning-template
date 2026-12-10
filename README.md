@@ -56,6 +56,8 @@ This repository provides a comprehensive **machine learning template** in a Jupy
 
 This template provides a flexible, customizable foundation for various datasets and use cases, making it an ideal starting point for efficient and reproducible machine learning projects. It is specifically tailored to structured tabular data (e.g., .csv, .xls, or SQL tables) using Pandas and Scikit-learn. It is not optimized for text, image, or time series data, which require specialized preprocessing, models, and tools (e.g., TensorFlow, PyTorch).
 
+<br>
+
 🛠️ **Built With**  
 [![Python][Python-badge]][Python-url]
 [![Pandas][Pandas-badge]][Pandas-url]
